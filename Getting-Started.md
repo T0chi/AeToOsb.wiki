@@ -34,7 +34,7 @@ You need to put [markers](https://www.youtube.com/watch?v=elSOljmO87I) on some o
 > **Layers:** Background, Fail, Pass, Foreground, Overlay, Sound.
 
 ### Composition setup
-Composition size should be exactly `1922` x `1080`. If you have already created one and need to resize it, then use 'Scale Composition.jsx' script located in `File > Scripts > Scale Composition.jsx` to resize it's content as well, and make sure to double check the composition settings `(ctrl + k)` or `Composition > Composition Settings...`.
+Composition size should be exactly `1922` x `1080`. If you have already created one and need to resize it, then use 'Scale Composition.jsx' script located in `File > Scripts > Scale Composition.jsx` to resize it's content as well, and make sure to double check the composition settings `(Ctrl + K)` or `Composition > Composition Settings...`.
 
 ### Exporting
 1. Open storybrew and create a new project.
