@@ -8,7 +8,7 @@ A lot of stuff still needs to be implemented, but most of the general functional
 ### Previews
 **AeToOsb Launcher**
 
-> This is the first window which you will see. It's basically a launcher (duh), and it's for when you want to close the main window to save space on your screen.
+> This is the first window which you will see. It's basically a launcher, and it's for when you want to close the main window to save space on your screen.
 
 ![AeToOsb Launcher](https://i.imgur.com/Dj05W5r.png)
 
