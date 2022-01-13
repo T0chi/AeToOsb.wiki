@@ -45,9 +45,9 @@ You need to put [markers](https://www.youtube.com/watch?v=elSOljmO87I) on some o
 
 4. Go to `Settings > Referenced Assemblies > Add assembly file` and then find and select the _Newtonsoft.Json.dll_ file. It should be located inside the scriptslibrary folder, alongside two new files; _AeToOsbParser.cs_ and _AeToOsbSettings.cs_.
 
-5. Now go back to the Effects tab in storybrew and click on _Add effect_. An effect named AeToOsb should be the the top of the list, select it and apply it. (Optional) you can also apply the _DeleteBackground_ script which will hide the main background in your storyboard in osu!.
+5. Now go back to the Effects tab in storybrew and click on _Add effect_. An effect named AeToOsb should be at the top of the list, select it and apply it. (Optional) you can also apply the _DeleteBackground_ script which will hide the main background in your storyboard in osu!.
 
-6. You will get an error on the AeToOsb effect, but don't worry. All you need to do is click on the gear icon on the right side of the effect name, and a Configurable tab should be opened up. To remove the error, you should replace the first field which is the path to the settings.json file. If you put your sript inside `C:\Program Files\Adobe\Adobe After Effects <replace with version>\Support Files\Scripts` then find the AeToOsb folder and the settings.json file should be located there. Copy the full path and paste it into the field in storybrew (also incluide _settings.json_ in the path name).
+6. You will get an error on the AeToOsb effect, but don't worry. All you need to do is click on the gear icon to the right side of the effect name, and a Configurable tab should be opened up. To remove the error, you should replace the first field which is the path to the settings.json file. If you put your sript inside `C:\Program Files\Adobe\Adobe After Effects <replace with version>\Support Files\Scripts` then find the AeToOsb folder and the settings.json file should be located there. Copy the full path and paste it into the field in storybrew (also include _settings.json_ at the end of the path).
 
 7. The next step is to organize the newly generated layers, which you can find inside the Layers tab.
 
