@@ -3,7 +3,7 @@ You can call it ATO, ATOSB or AEOSB in short, which is easier to write as well.
 
 A lot of stuff still needs to be implemented, but most of the general functionality should already work.
 
-### Here's some previews of how the plugin looks like.
+### Previews
 **AeToOsb Launcher**
 
 > This is the first window which you will see. It's basically a launcher (duh), and it's for when you want to close the main window to save space on your screen.
