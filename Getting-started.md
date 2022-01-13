@@ -16,7 +16,7 @@ Head over to https://github.com/Damnae/storybrew/wiki to get started!
 ***
 
 ### Composition setup
-Composition size should be exactly `1922 x 1080`. If you have already created one and need to resize it, then use 'Scale Composition.jsx' script located in `File > Scripts > Scale Composition.jsx` to resize it's content as well, and make sure to double check the composition settings `(ctrl + k)` or `Composition > Composition Settings...`.
+Composition size should be exactly `1922` x `1080`. If you have already created one and need to resize it, then use 'Scale Composition.jsx' script located in `File > Scripts > Scale Composition.jsx` to resize it's content as well, and make sure to double check the composition settings `(ctrl + k)` or `Composition > Composition Settings...`.
 
 ### Exporting
 1. Open storybrew and create a new project.
