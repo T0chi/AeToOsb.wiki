@@ -28,7 +28,7 @@ More utilities will probably be added in the future (if I'm not too lazy lol), b
 
 > **Text Helper:** is a utility which helps you split a Text layer into individual letters, words or lines. This is useful for when creating more advanced lyrics stuff.
 
-> **Keyframe Helper:** bakes a property and adds a keyframe every [custom interval] milliseconds. (a property is an object which affects a layer, like Scale, Position, Opacity etc). Baking basically means adding a keyframe every single frame, but in this case you can slightly reduce the amount of keyframes when the option "Optimize keyframes based on motion" is checked, in another case you can use the built-in effect "Smoother" to remove unnecessary keyframes after baking. "Smoother" can be found in the After Effects application under Window > Smoother.
+> **Keyframe Helper:** bakes a property and adds a keyframe every [custom interval] milliseconds. (a property is an object which affects a layer, like Scale, Position, Opacity etc). Baking basically means adding a keyframe every single frame, but in this case you can slightly reduce the amount of keyframes when the option "Optimize keyframes based on motion" is checked, in another case you can use the built-in effect "Smoother" to remove unnecessary keyframes after baking. "Smoother" can be found in the After Effects application under `Window > Smoother`.
 
 ![Utilities tab](https://i.imgur.com/oRX2Rvg.png)
 
