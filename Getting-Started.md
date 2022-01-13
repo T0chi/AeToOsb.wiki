@@ -23,6 +23,10 @@ If you have never used After Effects before, then please watch this video which 
 
 ***
 
+### Layers
+
+***
+
 ### Composition setup
 Composition size should be exactly `1922` x `1080`. If you have already created one and need to resize it, then use 'Scale Composition.jsx' script located in `File > Scripts > Scale Composition.jsx` to resize it's content as well, and make sure to double check the composition settings `(ctrl + k)` or `Composition > Composition Settings...`.
 
