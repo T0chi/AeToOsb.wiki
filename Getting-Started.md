@@ -13,7 +13,7 @@ If you have never used After Effects before, then please watch this video which 
 
 > Right click it and then go to `Properties > Security`, under the first scrollable box there should be an _Edit_ button. Click on it and then in the bottom scrollable box enable _Full Control_. Make sure to do this for all Groups (select a new group from the box above). Click _Apply_ at the bottom right, then _OK_ and just close the Properties window.
 
-> Again, this is so the plugin is able to overwrite the settings file.
+> Again, this is so the plugin is able to overwrite the settings file. No need to do this if you put the script outside of Program Files.
 
 4. Open After Effects and make sure _Allow Scripts to Write Files and Access Network_ is enabled in After Effects preferences. To enable this setting, you should go to `Edit > Preferences > Scripting & Preferences > Allow Scripts to Write Files and Access Network`.
 
