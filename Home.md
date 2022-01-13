@@ -17,6 +17,8 @@ A lot of stuff still needs to be implemented, but most of the general functional
 
 > The Home tab is for when you are ready to export a composition, or something like that :-). Use it for whatever you want!
 
+> **Render and import:** use this to export any composition which has unsupported items. They will be exported as .png GIF frames. You can also run this with currently selected compositions in the project panel.
+
 ![Home tab](https://i.imgur.com/j57pRKD.png)
 
 
