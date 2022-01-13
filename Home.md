@@ -3,6 +3,8 @@ You can call it ATO, ATOSB or AEOSB in short, which is easier to write as well.
 
 A lot of stuff still needs to be implemented, but most of the general functionality should already work.
 
+***
+
 ### Previews
 **AeToOsb Launcher**
 
@@ -47,9 +49,7 @@ A lot of stuff still needs to be implemented, but most of the general functional
 ![Status tab](https://i.imgur.com/TOzQoqn.png)
 
 
-### Useful information
-> Empty for now lol.
-
+***
 
 ### Todo list
-- [ ] 
+* To be filled.
