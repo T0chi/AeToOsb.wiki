@@ -1,9 +1,7 @@
 ### Install
-**Before you download this plugin**, you should first make sure to have installed storybrew.
+**Before you download this plugin**, you should first make sure to have installed storybrew. Head over to https://github.com/Damnae/storybrew/wiki to get started!
 
 If you have never used After Effects before, then please watch this video which will give you information about the basics: https://www.youtube.com/watch?v=hb2bbfiNBXA
-
-Head over to https://github.com/Damnae/storybrew/wiki to get started!
 
 1. Download the latest version of AeToOsb here: https://github.com/T0chi/AeToOsb/releases.
 
