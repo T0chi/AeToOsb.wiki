@@ -51,5 +51,5 @@ A lot of stuff still needs to be implemented, but most of the general functional
 
 ***
 
-### Todo list
+### Todo List
 * To be filled.
