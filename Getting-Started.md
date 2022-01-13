@@ -21,6 +21,9 @@ If you have never used After Effects before, then please watch this video which 
 
 5. Now to run the plugin, you should go to `File > Scripts` and select _AeToOsbLauncher.jsx_.
 
+### Composition setup
+Composition size should be exactly `1922` x `1080`. If you have already created one and need to resize it, then use 'Scale Composition.jsx' script located in `File > Scripts > Scale Composition.jsx` to resize it's content as well, and make sure to double check the composition settings `(Ctrl + K)` or `Composition > Composition Settings...`.
+
 ### Layers
 
 ![AeToOsb folder](https://i.imgur.com/fjqB0QY.png)
@@ -32,9 +35,6 @@ You need to put [markers](https://www.youtube.com/watch?v=elSOljmO87I) on some o
 > **Origins:** TopLeft, TopCentre, TopRight, CentreLeft, Centre, CentreRight, BottomLeft, BottomCentre, BottomRight.
 
 > **Layers:** Background, Fail, Pass, Foreground, Overlay, Sound.
-
-### Composition setup
-Composition size should be exactly `1922` x `1080`. If you have already created one and need to resize it, then use 'Scale Composition.jsx' script located in `File > Scripts > Scale Composition.jsx` to resize it's content as well, and make sure to double check the composition settings `(Ctrl + K)` or `Composition > Composition Settings...`.
 
 ### Exporting
 1. Open storybrew and create a new project.
