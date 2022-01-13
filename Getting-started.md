@@ -1,0 +1,38 @@
+### Install
+**Before you download this plugin**, you should first make sure to have installed storybrew.
+
+If you have never used After Effects before, then please watch this video which will give you information about the basics: https://www.youtube.com/watch?v=hb2bbfiNBXA
+
+Head over to https://github.com/Damnae/storybrew/wiki to get started!
+
+1. Download the latest version of AeToOsb here: https://github.com/T0chi/AeToOsb/releases.
+
+2. After the download has finished, drag the contents of the .zip file into `C:\Program Files\Adobe\Adobe After Effects <replace with version>\Support Files\Scripts`, or wherever your After Effects install is located.
+
+3. Open After Effects and make sure _Allow Scripts to Write Files and Access Network_ is enabled in After Effects preferences. To enable this setting, you should go to `Edit > Preferences > Scripting & Preferences > Allow Scripts to Write Files and Access Network`.
+
+4. Now to run the plugin, you should go to `File > Scripts` and select _AeToOsbLauncher.jsx_.
+
+***
+
+### Composition setup
+Composition size should be exactly `1922 x 1080`. If you have already created one and need to resize it, then use 'Scale Composition.jsx' script located in `File > Scripts > Scale Composition.jsx` to resize it's content as well, and make sure to double check the composition settings `(ctrl + k)` or `Composition > Composition Settings...`.
+
+### Exporting
+1. Open storybrew and create a new project.
+
+2. Now, go to After Effects and open the plugin. Since this might be your first time using it, I advise you to go through all the settings and teak them to your likings. Remember to fill in the scriptslibrary folder and output paths. The scriptslibrary folder can be found in your storybrew project folder.
+
+3. Click on _Export compositions_, wait till it's finished and then open storybrew.
+
+4. Go to `Settings > Referenced Assemblies > Add assembly file` and then find and select the _Newtonsoft.Json.dll_ file. It should be located inside the scriptslibrary folder, alongside two new files; _AeToOsbParser.cs_ and _AeToOsbSettings.cs_.
+
+5. Now go back to the Effects tab in storybrew and click on _Add effect_. An effect named AeToOsb should be the the top of the list, select it and apply it. (Optional) you can also apply the _DeleteBackground_ script which will hide the main background in your storyboard in osu!.
+
+6. You will get an error on the AeToOsb effect, but don't worry. All you need to do is click on the gear icon on the right side of the effect name, and a Configurable tab should be opened up. To remove the error, you should replace the first field which is the path to the settings.json file. If you put your sript inside `C:\Program Files\Adobe\Adobe After Effects <replace with version>\Support Files\Scripts` then find the AeToOsb folder and the settings.json file should be located there. Copy the full path and paste it into the field in storybrew (also incluide _settings.json_ in the path name).
+
+7. The next step is to organize the newly generated layers, which you can find inside the Layers tab.
+
+***
+
+If there's any issues with the plugin or storybrew script then please create an issue at https://github.com/T0chi/AeToOsb/issues, or find me on Discord `-Tochi#7863`.
