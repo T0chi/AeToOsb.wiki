@@ -5,9 +5,10 @@ If you have never used After Effects before, then please watch this video which 
 
 1. Download the latest version of AeToOsb here: https://github.com/T0chi/AeToOsb/releases.
 
-2. After the download has finished, drag the contents of the .zip file into `C:\Program Files\Adobe\Adobe After Effects <replace with version>\Support Files\Scripts`, or wherever your After Effects install is located.
+2. (Optional, also see 3.) After the download has finished, drag the contents of the .zip file into `C:\Program Files\Adobe\Adobe After Effects <replace with version>\Support Files\Scripts`, or wherever your After Effects install is located. This way you can access the script from inside After Effects without also being prompted to find the launcher.
 
-3. I haven't implemented an automatic way to change folder permissions yet, so for now you will need to do this manually; Find the _AeToOsb_ folder:
+3. I haven't implemented the settings file to be saved in Documents or AppData folder yet, so for now you will need to do this manually if you put it inside 
+After Effects' Scripts folder; Find the _AeToOsb_ folder:
 
 ![AeToOsb folder](https://i.imgur.com/cqFKL9J.png)
 
