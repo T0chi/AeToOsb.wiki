@@ -7,9 +7,15 @@ If you have never used After Effects before, then please watch this video which 
 
 2. After the download has finished, drag the contents of the .zip file into `C:\Program Files\Adobe\Adobe After Effects <replace with version>\Support Files\Scripts`, or wherever your After Effects install is located.
 
-3. Open After Effects and make sure _Allow Scripts to Write Files and Access Network_ is enabled in After Effects preferences. To enable this setting, you should go to `Edit > Preferences > Scripting & Preferences > Allow Scripts to Write Files and Access Network`.
+3. I haven't implemented an automatic way to change folder permissions yet, so for now you will need to do this manually; Find the _AeToOsb_ folder:
 
-4. Now to run the plugin, you should go to `File > Scripts` and select _AeToOsbLauncher.jsx_.
+![AeToOsb folder](https://i.imgur.com/cqFKL9J.png)
+
+> Right click it and then go to `Properties > Security`, under the first scrollable box there should be an _Edit_ button. Click on it and then in the bottom scrollable box enable _Full Control_. Click _Apply_ at the bottom right, then _OK_ and just close the Properties window.
+
+4. Open After Effects and make sure _Allow Scripts to Write Files and Access Network_ is enabled in After Effects preferences. To enable this setting, you should go to `Edit > Preferences > Scripting & Preferences > Allow Scripts to Write Files and Access Network`.
+
+5. Now to run the plugin, you should go to `File > Scripts` and select _AeToOsbLauncher.jsx_.
 
 ***
 
