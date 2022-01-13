@@ -54,6 +54,7 @@ This is only used when running the "Render and import" task, located in the Home
 ***
 
 ### Todo List
+* Convert keyframe easings compatible with storybrew/.osb
 * Make a list of unsupported layers in a composition
 * Create a Troubleshooting page
 * Implement Vector scaling
