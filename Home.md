@@ -63,6 +63,6 @@ This is only used when running the "Render and import" task, located in the Home
 * Convert square shape layers to 1px sprites on export
 * Independently keyframe the scale and opacity on Text letters on export
 * Make a few effects compatible for export like; fill color, gradient, audio spectrum, drop shadow, image filters etc
-* Add option to export text per sentence, character, or automatically detect the best option
+* Add option to export text per sentence, letter, or automatically detect the best option
 * Make it possible to change a sprite's commands in storybrew after exporting from After Effects
 * Make 3D layers exportable
