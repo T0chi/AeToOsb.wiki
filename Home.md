@@ -1,0 +1,55 @@
+### AeToOsb
+You can call it ATO, ATOSB or AEOSB in short, which is easier to write as well.
+
+A lot of stuff still needs to be implemented, but most of the general functionality should already work.
+
+### Here's some previews of how the plugin looks like.
+**AeToOsb Launcher**
+
+> This is the first window which you will see. It's basically a launcher (duh), and it's for when you want to close the main window to save space on your screen.
+
+![AeToOsb Launcher](https://i.imgur.com/Dj05W5r.png)
+
+
+**Home tab**
+
+> The Home tab is for when you are ready to export a composition, or something like that :-). Use it for whatever you want!
+
+![Home tab](https://i.imgur.com/j57pRKD.png)
+
+
+**Utilities tab**
+
+> More utilities will probably be added in the future (if I'm not too lazy lol), but you can use these two for now.
+
+> **Text Helper:** is a utility which helps you split a Text layer into individual letters, words or lines. This is useful for when creating more advanced lyrics stuff.
+
+> **Keyframe Helper:** bakes a property and adds a keyframe every [custom interval] milliseconds. (a property is an object which affects a layer, like Scale, Position, Opacity etc). Baking basically means adding a keyframe every single frame, but in this case you can slightly reduce the amount of keyframes when the option "Optimize keyframes based on motion" is checked, in another case you can use the built-in effect "Smoother" to remove unnecessary keyframes after baking. "Smoother" can be found in the After Effects application under Window > Smoother.
+
+![Utilities tab](https://i.imgur.com/oRX2Rvg.png)
+
+
+**Settings tab**
+
+> The settings tab is for tweaking a few stuff to your likings. Some of the settings is disabled because I haven't implemented the functionality yet.
+
+> **Scriptslibrary folder:** paste your storybrew project's scriptslibrary folder here.
+
+> **Output path:** paste a path for the output of the exported composition data (.json file). Ideally the path should be in the same storybrew project folder.
+
+![Settings tab](https://i.imgur.com/UMBwqVF.png)
+
+
+**Status tab**
+
+> This is only used when running the "Render and import" task, located in the Home tab.
+
+![Status tab](https://i.imgur.com/TOzQoqn.png)
+
+
+### Useful information
+> Empty for now lol.
+
+
+### Todo list
+- [ ] 
