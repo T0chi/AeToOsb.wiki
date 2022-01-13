@@ -61,7 +61,7 @@ This is only used when running the "Render and import" task, located in the Home
 * Loop helper, to apply loop info on layers so layer will be converted to a LoopGroups when exported
 * Make scale and rotation work on parented layers
 * Convert square shape layers to 1px sprites on export
-* Text letters' scale and fade should be independently keyframed on export
+* Independently keyframe the scale and opacity on Text letters on export
 * Make a few effects compatible for export like; fill color, gradient, audio spectrum, drop shadow, image filters etc
 * Add option to export text per sentence, character, or automatically detect the best option
 * Make it possible to change a sprite's commands in storybrew after exporting from After Effects
