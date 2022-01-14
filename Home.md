@@ -54,6 +54,8 @@ This is only used when running the "Render and import" task, located in the Home
 ***
 
 ### Todo List
+* Fix Output Module stuff
+* Export sequences as a sprite Animation
 * Convert keyframe easings from After Effects to compatible easings in storybrew/.osb
 * Make a list of unsupported layers in a composition
 * Create a Troubleshooting page
