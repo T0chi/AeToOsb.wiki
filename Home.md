@@ -54,7 +54,7 @@ This is only used when running the "Render and import" task, located in the Home
 ***
 
 ### Todo List
-* Fix Output Module stuff
+* Backward compability to After Effects CC 2015.1 (13.6.0)
 * Export sequences as a sprite Animation
 * Convert keyframe easings from After Effects to compatible easings in storybrew/.osb
 * Make a list of unsupported layers in a composition
