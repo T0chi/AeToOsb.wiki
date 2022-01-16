@@ -56,7 +56,7 @@ This is only used when running the "Render and import" task, located in the Home
 ### Todo List
 * Backward compability to After Effects CC 2015.1 (13.6.0)
 * Export sequences as a sprite Animation
-* Store all commands in dictionary/list with 3 pairs (easing, time, value) and make it possible to change these values for any sprite's commands before generating them as .osb in storybrew.
+* Store all commands in a dictionary/list with 3 pairs (easing, time, value) and make it possible to change these values for any sprite's commands before generating them as .osb in storybrew.
 * Convert keyframe easings from After Effects to compatible easings in storybrew/.osb
 * Make a list of unsupported layers in a composition
 * Create a Troubleshooting page
