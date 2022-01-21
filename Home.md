@@ -17,7 +17,7 @@ This is the first window which you will see. It's basically a launcher, and it's
 
 The Home tab is for when you are ready to export a composition, or something like that :-). Use it for whatever you want!
 
-> **Render and import:** use this to export any composition which has unsupported layers. They will be exported as .png GIF frames. You can also run this with currently selected compositions in the project panel.
+> **Render and import:** use this to export any composition which has unsupported layers. They will be exported as .png GIF frames. You can also run this with currently selected compositions in the project panel. **Disabled layers are ignored**.
 
 ![Home tab](https://i.imgur.com/j57pRKD.png)
 
