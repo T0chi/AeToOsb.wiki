@@ -9,11 +9,6 @@
 * Video
 * 3D file
 * Vector file
-* Script file
-* JSON file
-* mgJSON file
-* CSV file
-* TXT file
 
 These types or layers will only remain unsupported as long as they're enabled (visible).
 
