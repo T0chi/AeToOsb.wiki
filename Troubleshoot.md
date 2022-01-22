@@ -29,12 +29,12 @@ These types or layers will only remain unsupported as long as they're enabled (v
 ### Nested compositions
 To avoid getting the "unsuported layers" error; you will need to disable the compositions within your main composition (click on the eye icon)
 
-![eye icon](https://i.imgur.com/n0zlxw4.png)
+![Eye icon](https://i.imgur.com/n0zlxw4.png)
 
 and then select the nested compositions in the project panel, including the main composition (the panel to the left with all your files & items) and now you can export them all at once.
 
-![eye icon](https://i.imgur.com/QO29VYN.png)
+![Project panel](https://i.imgur.com/QO29VYN.png)
 
 **Remeber to check if the nested compositions has the correct Start Timecode in Composition Settings (it determines when it should start on the Timeline of the main composition)**.
 
-![eye icon](https://i.imgur.com/WSAcuyn.png)
+![Composition settings](https://i.imgur.com/WSAcuyn.png)
