@@ -9,3 +9,8 @@
   * [Composition Setup](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#composition-setup)
   * [Layers](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#layers)
   * [Exporting](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#exporting)
+
+# Troubleshoot
+  * **[[Troubleshoot]]**
+  * [Installing](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#unsupported-layers)
+  * [Installing](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#composition)
