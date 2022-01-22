@@ -12,5 +12,5 @@
 
 # Troubleshoot
   * **[[Troubleshoot]]**
-  * [Installing](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#unsupported-layers)
-  * [Installing](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#composition)
+  * [Unsupported Layers](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#unsupported-layers)
+  * [Compositions](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#composition)
