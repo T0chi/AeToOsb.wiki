@@ -54,6 +54,7 @@ This is only used when running the "Render and import" task, located in the Home
 ***
 
 ### Todo List
+* Convert .ai svg shapes to AE shapes.
 * Configurable option to change sb folder name in AeToOsb.cs
 * Store all commands in a dictionary/list with 3 pairs (easing, time, value) and make it possible to change these values for any sprite's commands before generating them as .osb in storybrew
 * Convert keyframe easings from After Effects to compatible easings in storybrew/.osb
