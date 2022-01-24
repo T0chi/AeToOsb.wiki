@@ -38,3 +38,10 @@ and then select the nested compositions in the project panel, including the main
 **Remember to check if the nested compositions has the correct Start Timecode in Composition Settings (it determines when it should start on the Timeline of the main composition)**.
 
 ![Composition settings](https://i.imgur.com/WSAcuyn.png)
+
+
+## Storybrew
+### A generic error occurred in GDI+
+![Generic error](https://i.imgur.com/mweEuxf.png)
+Try to save the Storybrew project again `(Ctrl + S)`.
+If this doesn't help, then please contact [-Tochi](https://osu.ppy.sh/users/3664366).
