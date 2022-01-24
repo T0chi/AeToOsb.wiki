@@ -1,5 +1,5 @@
 ### AeToOsb
-You can call it ATO, ATOSB or AEOSB in short, which is easier to write as well.
+**Abbreviations:** ATO, ATOSB or AEOSB, whichever is easiest.
 
 A lot of stuff still needs to be implemented, but most of the general functionality should already work.
 
