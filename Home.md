@@ -3,6 +3,11 @@
 
 A lot of stuff still needs to be implemented, but most of the general functionality should already work.
 
+### Disclaimer
+It may only work from one of these versions:
+* After Effects CC 2015.1 (version 13.6.0)
+* After Effects 2022 (October 2021, version 22.0)
+
 ***
 
 ### Previews
