@@ -44,6 +44,6 @@ and then select the nested compositions in the project panel, including the main
 ### A generic error occurred in GDI+
 ![Generic error](https://i.imgur.com/mweEuxf.png)
 
-Try to re-save the AeToOsb.cs effect (edit and then save it).
+Try to re-load Storybrew by re-saving any effects (`Ctrl + S` inside an effect).
 
 If this doesn't help, then please contact [-Tochi](https://osu.ppy.sh/users/3664366).
