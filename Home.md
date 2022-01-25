@@ -60,18 +60,11 @@ This is only used when running the "Render and import" task, located in the Home
 
 ### Todo List
 * Convert .ai svg shapes to AE shapes.
-* Configurable option to change sb folder name in AeToOsb.cs
 * Store all commands in a dictionary/list with 3 pairs (easing, time, value) and make it possible to change these values for any sprite's commands before generating them as .osb in storybrew
 * Convert keyframe easings from After Effects to compatible easings in storybrew/.osb
-* Make a list of unsupported layers in a composition
-* Create a Troubleshooting page
-* Implement Vector scaling
-* Being able to export multiple compositons to the same storybrew project
 * Loop helper, to apply loop info on layers so layer will be converted to a LoopGroups when exported
 * Make scale and rotation work on parented layers
-* Convert square shape layers to 1px sprites on export
 * Independently keyframe the scale and opacity on Text letters on export
 * Make a few effects compatible for export like; fill color, gradient, audio spectrum, drop shadow, image filters etc
-* Add option to export text per sentence, letter, or automatically detect the best option
 * Make it possible to change a sprite's commands in storybrew after exporting from After Effects
 * Make 3D layers exportable
