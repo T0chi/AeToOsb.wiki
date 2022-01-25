@@ -1,4 +1,4 @@
-### Install
+## Install
 **Before you download this plugin**, you should first make sure to have installed storybrew.
 
 Head over to https://github.com/Damnae/storybrew/wiki to get started!
@@ -16,7 +16,7 @@ If you have never used After Effects before, then please watch this video which 
 ### Composition setup
 Composition size should be exactly `1922` x `1080`. If you have already created one and need to resize it, then use 'Scale Composition.jsx' script located in `File > Scripts > Scale Composition.jsx` to resize it's content as well, and make sure to double check the composition settings `(Ctrl + K)` or `Composition > Composition Settings...`.
 
-### Layers & Markers
+## Layers & Markers
 
 ![AeToOsb folder](https://i.imgur.com/fjqB0QY.png)
 
@@ -30,7 +30,7 @@ You need to put [markers](https://www.youtube.com/watch?v=elSOljmO87I) on some o
 
 > **LoopTypes:** LoopOnce, LoopForever.
 
-### Exporting
+## Exporting
 1. Open storybrew and create a new project.
 
 2. Now, go to After Effects and open the plugin. Since this might be your first time using it, I advise you to go through all the settings and teak them to your likings. Remember to fill in the scriptslibrary folder and output paths. The scriptslibrary folder can be found in your storybrew project folder.
