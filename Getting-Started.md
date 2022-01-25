@@ -13,7 +13,7 @@ If you have never used After Effects before, then please watch this video which 
 
 4. Now to run the plugin, you should go to `File > Scripts` and select _AeToOsbLauncher.jsx_.
 
-### Composition setup
+## Composition setup
 Composition size should be exactly `1922` x `1080`. If you have already created one and need to resize it, then use 'Scale Composition.jsx' script located in `File > Scripts > Scale Composition.jsx` to resize it's content as well, and make sure to double check the composition settings `(Ctrl + K)` or `Composition > Composition Settings...`.
 
 ## Layers & Markers
