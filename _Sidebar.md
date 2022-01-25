@@ -7,7 +7,7 @@
   * **[[Getting Started]]**
   * [Installing](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#install)
   * [Composition Setup](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#composition-setup)
-  * [Layers](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#layers)
+  * [Layers & Markers](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#layers--markers)
   * [Exporting](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#exporting)
 
 # Troubleshoot
