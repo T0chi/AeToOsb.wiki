@@ -16,13 +16,13 @@ If you have never used After Effects before, then please watch this video which 
 ### Composition setup
 Composition size should be exactly `1922` x `1080`. If you have already created one and need to resize it, then use 'Scale Composition.jsx' script located in `File > Scripts > Scale Composition.jsx` to resize it's content as well, and make sure to double check the composition settings `(Ctrl + K)` or `Composition > Composition Settings...`.
 
-### Layers
+### Layers & Markers
 
 ![AeToOsb folder](https://i.imgur.com/fjqB0QY.png)
 
 You need to put [markers](https://www.youtube.com/watch?v=elSOljmO87I) on some of the layers, so in both storybrew and .osb it will recognize which origin and layer each of the composition layer has. To add a marker you can use the `Numpad *` or add one manually while selecting a layer under `Layer > Markers > Add Marker`. After adding the first marker, you should either double click it after your cursor changes while hovering over it and then type in one of the following Origins or Layers below. The other way is to right click the marker after your cursor changes while hovering over it, and then click on Settings to edit it.
 
-**You only need to put markers on these layers:** Text layers, Image layers, Sequences (more might be added).
+**You only need to put certain markers on these layers:** Text layers, Image layers, Sequences, Shape layers (more might be added).
 
 > **Origins:** TopLeft, TopCentre, TopRight, CentreLeft, Centre, CentreRight, BottomLeft, BottomCentre, BottomRight.
 
