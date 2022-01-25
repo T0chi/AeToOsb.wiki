@@ -5,7 +5,7 @@ Head over to https://github.com/Damnae/storybrew/wiki to get started!
 
 If you have never used After Effects before, then please watch this video which will give you information about the basics: https://www.youtube.com/watch?v=hb2bbfiNBXA
 
-1. Download the latest version of AeToOsb here: https://github.com/T0chi/AeToOsb/releases.
+1. **Download the latest version of AeToOsb here: https://github.com/T0chi/AeToOsb/releases.**
 
 2. After the download has finished run the installer. To install it manually; drag the `AeToOsbLauncher.jsx` from the the .zip file into `C:\Program Files\Adobe\Adobe After Effects <replace with version>\Support Files\Scripts` then drag the `AeToOsb` folder from the .zip file into `C:\Users\%USERPROFILE%\Documents\AeToOsb` create a new folder called AeToOsb if necessary.
 
