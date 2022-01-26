@@ -25,10 +25,15 @@ You need to put [markers](https://www.youtube.com/watch?v=elSOljmO87I) on some o
 **You only need to put certain markers on these layers:** Text layers, Image layers, Sequences, Shape layers (more might be added).
 
 > **Origins:** TopLeft, TopCentre, TopRight, CentreLeft, Centre, CentreRight, BottomLeft, BottomCentre, BottomRight.
+> * **Abbr.:** TL, TC, TR, CL, C, CR, BL, BC, BR.
 
 > **Layers:** Background, Fail, Pass, Foreground, Overlay, Sound.
+> * **Abbr.:** BG, F, P, FG, O, S.
 
 > **LoopTypes:** LoopOnce, LoopForever.
+> * **Abbr.:** LO, LF, 1, 0 (1 is equal to loopOnce, 0 is equal to loopForever).
+
+Marker abbreviations were added in v0.8.3-beta.
 
 ## Exporting
 1. Open storybrew and create a new project.
