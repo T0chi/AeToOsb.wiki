@@ -32,7 +32,7 @@ Text layers, Image layers, Sequences, Shape layers (more might be added).
 > * **Abbr.:** BG, F, P, FG, O, S.
 
 > **LoopTypes (sequences only):** LoopOnce, LoopForever.
-> * **Abbr.:** LO, LF, 1, 0 (1 is equal to loopOnce, 0 is equal to loopForever).
+> * **Abbr.:** LO, LF, 1, 0 (1 is equal to LoopOnce, 0 is equal to LoopForever).
 
 Marker abbreviations were added in [v0.8.3-beta](https://github.com/T0chi/AeToOsb/releases/tag/v0.8.3-beta).
 
