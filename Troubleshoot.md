@@ -9,7 +9,7 @@
 * 3D file
 * Vector file
 
-These types or layers will only remain unsupported as long as they're enabled (visible).
+These types of layers will only remain unsupported as long as they're enabled (visible).
 
 #### Supported Layers:
 * Image
