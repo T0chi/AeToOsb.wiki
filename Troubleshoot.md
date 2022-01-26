@@ -1,5 +1,4 @@
 ## Unsupported Layers
-* Shape (temporarily)
 * Composition
 * Adjustment
 * Light
@@ -18,10 +17,10 @@ These types or layers will only remain unsupported as long as they're enabled (v
 * Audio
 * Null
 * Sequence
+* Shape
 
 **To be supported:**
 > * Camera
-> * Shape
 > * 3D transforms
 
 
