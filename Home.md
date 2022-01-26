@@ -62,7 +62,7 @@ This is only used when running the "Render and import" task, located in the Home
 * Support abbreviations for markers (best for layers with short duration)
 * Make origin markers optional and fall back to centre if none detected
 * Convert .ai svg shapes to AE shapes
-* Support masking
+* Possibly support masking, [gaussian blur, drop shadow & outer glow](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.drawinggroup.bitmapeffect?view=windowsdesktop-6.0) using [PresentationCore.dll](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.effects?view=windowsdesktop-6.0)
 * Store all commands in a dictionary/list with 3 pairs (easing, time, value) and make it possible to change these values for any sprite's commands before generating them as .osb in storybrew
 * Convert keyframe easings from After Effects to compatible easings in storybrew/.osb
 * Loop helper, to apply loop info on layers so layer will be converted to a LoopGroups when exported
