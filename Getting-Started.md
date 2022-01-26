@@ -33,7 +33,7 @@ You need to put [markers](https://www.youtube.com/watch?v=elSOljmO87I) on some o
 > **LoopTypes:** LoopOnce, LoopForever.
 > * **Abbr.:** LO, LF, 1, 0 (1 is equal to loopOnce, 0 is equal to loopForever).
 
-Marker abbreviations were added in [v0.8.2-beta](https://github.com/T0chi/AeToOsb/releases/tag/v0.8.2-beta).
+Marker abbreviations were added in [v0.8.3-beta](https://github.com/T0chi/AeToOsb/releases/tag/v0.8.3-beta).
 
 ## Exporting
 1. Open storybrew and create a new project.
