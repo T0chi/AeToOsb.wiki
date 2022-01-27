@@ -59,6 +59,7 @@ This is only used when running the "Render and import" task, located in the Home
 ***
 
 ### Todo List
+* Convert Solid to sprites like Shapes layers.
 * Improve separated Text and parented layers export speed and performance by applying expressions on properties > convert them to keyframes
 * Support abbreviations for markers (best for layers with short duration)
 * Make origin markers optional and fall back to centre if none detected
