@@ -59,6 +59,7 @@ This is only used when running the "Render and import" task, located in the Home
 ***
 
 ### Todo List
+* Reuse same sprites if identical (shape layers & solids)
 * Convert Solid to sprites like Shapes layers.
 * Improve separated Text and parented layers export speed and performance by applying expressions on properties > convert them to keyframes
 * Support abbreviations for markers (best for layers with short duration)
