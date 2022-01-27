@@ -59,7 +59,7 @@ This is only used when running the "Render and import" task, located in the Home
 ***
 
 ### Todo List
-* Improve parented layers export speed and performance by applying expressions on properties > convert them to keyframes, instead of baking every single x amount of frames.
+* Improve separated Text and parented layers export speed and performance by applying expressions on properties > convert them to keyframes
 * Support abbreviations for markers (best for layers with short duration)
 * Make origin markers optional and fall back to centre if none detected
 * Convert .ai svg shapes to AE shapes
