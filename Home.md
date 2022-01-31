@@ -66,4 +66,5 @@ This is only used when running the "Render and import" task, located in the Home
 * Independently keyframe the scale and opacity on Text letters on export (when Export text per letter is enabled)
 * Make a few effects compatible for export like; fill color, gradient, audio spectrum, drop shadow, image filters etc
 * Make 3D layers exportable
+* Marker that flags a layer/composition as (hitobject-overlay-effect)
 * Possibly support masking, [gaussian blur, drop shadow & outer glow](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.drawinggroup.bitmapeffect?view=windowsdesktop-6.0) effects using [PresentationCore.dll](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.effects?view=windowsdesktop-6.0)
