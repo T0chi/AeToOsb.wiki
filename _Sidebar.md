@@ -9,6 +9,7 @@
   * [Composition Setup](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#composition-setup)
   * [Layers & Markers](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#layers--markers)
   * [Blending Mode](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#blending-mode)
+  * [Effects](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#effects)
   * [Exporting](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#exporting)
 
 # Troubleshoot
