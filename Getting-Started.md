@@ -39,6 +39,9 @@ Marker abbreviations were added in [v0.8.3-beta](https://github.com/T0chi/AeToOs
 ## Blending Mode
 Select any blending mode on a layer to apply Additive.
 
+## Effects
+Not supported yet.
+
 ## Exporting
 1. Open storybrew and create a new project.
 
