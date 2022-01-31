@@ -36,6 +36,9 @@ Text layers, Image layers, Sequences, Shape layers (more might be added).
 
 Marker abbreviations were added in [v0.8.3-beta](https://github.com/T0chi/AeToOsb/releases/tag/v0.8.3-beta).
 
+## Blending Mode
+Select any blending mode on a layer to apply Additive.
+
 ## Exporting
 1. Open storybrew and create a new project.
 
