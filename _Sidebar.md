@@ -14,6 +14,7 @@
 
 # Troubleshoot
   * **[[Troubleshoot]]**
+  * [File Doesn't Exists](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#file-doesnt-exists)
   * [Unsupported Layers](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#unsupported-layers)
   * [Compositions](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#composition)
   * [Storybrew](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#storybrew)
