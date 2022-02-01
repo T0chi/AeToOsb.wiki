@@ -54,7 +54,7 @@ Try to re-load Storybrew by re-saving any effects (`Ctrl + S` inside an effect).
 
 If this doesn't help, then please contact [-Tochi](https://osu.ppy.sh/users/3664366).
 
-### Unexpected error during Updating
+### Could not find part of the path... (Newtonsoft.Json.dll related)
 ![Newtonsoft.Json.dll error](https://i.imgur.com/7It9sTF.png)
 
 If ur Documents folder isn't in C drive then I think u might get this error.
