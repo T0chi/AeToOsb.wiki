@@ -2,7 +2,6 @@
 * Composition
 * Adjustment
 * Light
-* Solid
 * 3D transforms (temporarily)
 * Placeholder
 * Video
@@ -16,6 +15,7 @@ These types of layers will only remain unsupported as long as they're enabled (v
 * Text
 * Audio
 * Null
+* Solid
 * Sequence
 * Shape
 
@@ -50,4 +50,4 @@ If this doesn't help, then please contact [-Tochi](https://osu.ppy.sh/users/3664
 ### Unexpected error during Updating
 ![Newtonsoft.Json.dll error](https://i.imgur.com/7It9sTF.png)
 
-Unsolved for now, I think this is a VS Code error. (Thank u Seros for getting this error!! :D)
+If ur Documents folder isn't in C drive then I think u might get this error.
