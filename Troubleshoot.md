@@ -46,3 +46,8 @@ and then select the nested compositions in the project panel, including the main
 Try to re-load Storybrew by re-saving any effects (`Ctrl + S` inside an effect).
 
 If this doesn't help, then please contact [-Tochi](https://osu.ppy.sh/users/3664366).
+
+### Unexpected error during Updating
+![Newtonsoft.Json.dll error](https://i.imgur.com/7It9sTF.png)
+
+Unsolved for now, I think this is a VS Code error.
