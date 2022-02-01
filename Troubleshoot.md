@@ -1,7 +1,9 @@
 ## File Doesn't Exists!
 If you get an error where it says something like this in After Effects, then it's most likely because your Documents folder isn't in C drive.
 * You will need to change the file paths manually inside the AeToOsbLauncher.jsx and AeToOsb.jsx scripts, also in the AeToOsb.cs storybrew effect.
-* Will try to make it possible to change the location to your Documents folder in the next release.
+* Might also be why the AeToOsb folder isn't inside your Documents folder... (if it isn't then download the .zip version and drag it into that folder)
+
+Will try to make it possible to change the location to your Documents folder in the next release.
 
 ## Unsupported Layers
 * Composition
