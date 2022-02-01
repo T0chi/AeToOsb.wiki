@@ -50,4 +50,4 @@ If this doesn't help, then please contact [-Tochi](https://osu.ppy.sh/users/3664
 ### Unexpected error during Updating
 ![Newtonsoft.Json.dll error](https://i.imgur.com/7It9sTF.png)
 
-Unsolved for now, I think this is a VS Code error.
+Unsolved for now, I think this is a VS Code error. (Thank u Seros for getting this error!! :D)
