@@ -51,7 +51,7 @@ Not supported yet.
 
 4. Go to `Settings > Referenced Assemblies > Add assembly file` and then find and select the _Newtonsoft.Json.dll_ file. It should be located inside the scriptslibrary folder, alongside two new files; _AeToOsbParser.cs_ and _AeToOsbSettings.cs_.
 
-5. Now go back to the Effects tab in storybrew and click on _Add effect_. An effect named AeToOsb should be at the top of the list, select it and apply it. (Optional) you can also apply the _DeleteBackground_ script which will hide the main background in your storyboard in osu!.
+5. Now go back to the Effects tab in storybrew and click on _Add effect_. An effect named AeToOsb should be at the top of the list, select it and apply it.
 
 6. The next step is to organize the newly generated layers, which you can find inside the Layers tab.
 
