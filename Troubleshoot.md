@@ -32,7 +32,7 @@ These types of layers will only remain unsupported as long as they're enabled (v
 
 ## Parented Layers
 ### Nested parents
-You might run into issues when the parent of a parented layer is also parented by another layer.
+You might run into export issues when the parent of a parented layer is also parented by another layer.
 
 `Child Layer > Parent Layer > Main Parent Layer`
 
