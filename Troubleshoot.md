@@ -30,6 +30,19 @@ These types of layers will only remain unsupported as long as they're enabled (v
 > * Camera
 > * 3D transforms
 
+## Text Layers
+**Source Text**
+
+* Keyframes and expressions on Source Text will be ignored (for now?...)
+
+**Animators**
+
+* Not supported (yet?)
+
+**Letter Spacing (Tracking)**
+
+* Tracking is only accounted for when the 'Export text per letter' option is enabled. But only for the first Tracking value (if keyframed)
+
 ## Parented Layers
 ### Nested parents
 You might run into export issues when the parent of a parented layer is also parented by another layer.
