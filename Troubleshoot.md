@@ -33,7 +33,7 @@ These types of layers will only remain unsupported as long as they're enabled (v
 ## Text Layers
 **Source Text**
 
-* Keyframes and expressions on Source Text will be ignored (for now?...)
+* Keyframes and expressions on Source Text are not supported (for now?...)
 
 **Animators**
 
