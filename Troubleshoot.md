@@ -30,6 +30,11 @@ These types of layers will only remain unsupported as long as they're enabled (v
 > * Camera
 > * 3D transforms
 
+## Parented Layers
+### Nested parents
+You might run into issues when the parent of a parented layer is also parented by another layer.
+
+`Child Layer > Parent Layer > Main Parent Layer`
 
 ## Composition
 ### Nested compositions
@@ -44,7 +49,6 @@ and then select the nested compositions in the project panel, including the main
 **Remember to check if the nested compositions has the correct Start Timecode in Composition Settings (it determines when it should start on the Timeline of the main composition)**.
 
 ![Composition settings](https://i.imgur.com/WSAcuyn.png)
-
 
 ## Storybrew
 ### A generic error occurred in GDI+
