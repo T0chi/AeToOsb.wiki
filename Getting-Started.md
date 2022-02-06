@@ -3,13 +3,19 @@
 
 Head over to https://github.com/Damnae/storybrew/wiki to get started!
 
-If you have never used After Effects before, then please watch this video which will give you information about the basics: https://www.youtube.com/watch?v=hb2bbfiNBXA
+If you have never used After Effects before, then please watch this video which will give you information about the basics:
 
-1. **Download the latest version of AeToOsb here: https://github.com/T0chi/AeToOsb/releases.**
+https://www.youtube.com/watch?v=hb2bbfiNBXA
 
-2. After the download has finished run the installer. To install it manually; drag the `AeToOsbLauncher.jsx` from the the .zip file into `C:\Program Files\Adobe\Adobe After Effects <replace with version>\Support Files\Scripts` then drag the `AeToOsb` folder from the .zip file into `C:\Users\%USERPROFILE%\Documents\AeToOsb` create a new folder called AeToOsb if necessary.
+1. **Download the latest version (recommmended with installer): https://github.com/T0chi/AeToOsb/releases.**
 
-3. Open After Effects and make sure _Allow Scripts to Write Files and Access Network_ is enabled in After Effects preferences. To enable this setting, you should go to `Edit > Preferences > Scripting & Preferences > Allow Scripts to Write Files and Access Network`.
+2. After the download has finished run the installer.
+* To install it manually; drag the `AeToOsbLauncher.jsx` from the the .zip file into
+* `C:\Program Files\Adobe\Adobe After Effects <replace with version>\Support Files\Scripts`
+* then drag the `AeToOsb` folder from the .zip file into `C:\Users\%USERPROFILE%\Documents\AeToOsb` and create a new folder called AeToOsb if necessary.
+
+3. Open After Effects and make sure _Allow Scripts to Write Files and Access Network_ is enabled in After Effects preferences. To enable this setting, you should go to
+* `Edit > Preferences > Scripting & Preferences > Allow Scripts to Write Files and Access Network`.
 
 4. Now to run the plugin, you should go to `File > Scripts` and select _AeToOsbLauncher.jsx_.
 
