@@ -10,9 +10,6 @@ https://www.youtube.com/watch?v=hb2bbfiNBXA
 1. **Download the latest version (recommmended with installer): https://github.com/T0chi/AeToOsb/releases.**
 
 2. After the download has finished run the installer.
-* To install it manually; drag the `AeToOsbLauncher.jsx` from the the .zip file into
-* `C:\Program Files\Adobe\Adobe After Effects <replace with version>\Support Files\Scripts`
-* then drag the `AeToOsb` folder from the .zip file into `C:\Users\%USERPROFILE%\Documents\AeToOsb` and create a new folder called AeToOsb if necessary.
 
 3. Open After Effects and make sure _Allow Scripts to Write Files and Access Network_ is enabled in After Effects preferences. To enable this setting, you should go to
 * `Edit > Preferences > Scripting & Preferences > Allow Scripts to Write Files and Access Network`.
