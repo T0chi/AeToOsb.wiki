@@ -55,9 +55,9 @@ Convert an expression to keyframes (baking) to be able to export them.
 
 * To remove unnecessary keyframes, use the [Smoother effect](https://helpx.adobe.com/after-effects/using/assorted-animation-tools.html#smooth_motion_and_velocity_by_removing_extra_keyframes) `Window > Smoother` or the [Smooth expression](https://www.youtube.com/watch?v=HkkSL2gupRw):
 
-![Smoother](https://i.imgur.com/7bBhPja.png)
+*I usually always use these settings:*
 
-*(I usually always use these settings)*
+![Smoother](https://i.imgur.com/7bBhPja.png)
 
 ## Effects
 Not supported yet.
