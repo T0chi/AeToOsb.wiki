@@ -48,7 +48,7 @@ Convert an expression to keyframes (baking) to be able to export them.
 ![Apply Expression](https://i.imgur.com/vkuY7AG.gif)
 
 * To disable an expression, repeat the same process as above.
-* Expressions and keyframes on a TextLayer's Source Text will not be exported.
+* Expressions and keyframes on a TextLayer's Source Text property will not be exported.
 * To use Convert Expression to Keyframes, right click on a property that has an expression then go to `Keyframe Assistant > Convert Expressions to Keyframes`:
 
 ![Convert Expression to Keyframes](https://i.imgur.com/3GUdX7P.gif)
