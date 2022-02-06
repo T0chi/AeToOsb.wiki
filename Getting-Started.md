@@ -11,7 +11,7 @@ https://www.youtube.com/watch?v=hb2bbfiNBXA
 
 2. After the download has finished run the installer.
 
-3. Open After Effects and make sure _Allow Scripts to Write Files and Access Network_ is enabled in After Effects preferences. To enable this setting, you should go to
+3. Open After Effects and make sure _Allow Scripts to Write Files and Access Network_ is enabled in After Effects preferences. To enable this setting, you should go to:
 * `Edit > Preferences > Scripting & Preferences > Allow Scripts to Write Files and Access Network`.
 
 4. Now to run the plugin, you should go to `File > Scripts` and select _AeToOsbLauncher.jsx_.
