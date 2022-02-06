@@ -51,7 +51,7 @@ Convert an expression to keyframes (baking) to be able to export them.
 * Expressions and keyframes on a TextLayer's Source Text will not be exported.
 * To use Convert Expression to Keyframes, right click on a property that has an expression then go to `Keyframe Assistant > Convert Expressions to Keyframes`:
 
-![Convert Expressions to Keyframes](https://i.imgur.com/3GUdX7P.gif)
+![Convert Expression to Keyframes](https://i.imgur.com/3GUdX7P.gif)
 
 * To remove unnecessary keyframes, use the [Smoother effect](https://helpx.adobe.com/after-effects/using/assorted-animation-tools.html#smooth_motion_and_velocity_by_removing_extra_keyframes) `Window > Smoother` or the [Smooth expression](https://www.youtube.com/watch?v=HkkSL2gupRw):
 
