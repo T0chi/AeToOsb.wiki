@@ -43,7 +43,7 @@ Select any blending mode on a layer to apply Additive.
 Convert an expression to keyframes (baking) to be able to export them.
 
 * An expression is applied to a property if the color of the values are red.
-* Hold down the `Alt` key while left/right clicking on a Stopwatch icon to enable expressions on a property:
+* Hold down the `Alt` key while left/right clicking on the Stopwatch icon to enable expressions on a property:
 
 ![Apply Expression](https://i.imgur.com/vkuY7AG.gif)
 
