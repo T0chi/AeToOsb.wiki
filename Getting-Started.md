@@ -40,7 +40,7 @@ Marker abbreviations were added in [v0.8.3-beta](https://github.com/T0chi/AeToOs
 Select any blending mode on a layer to apply Additive.
 
 ## Expressions
-Convert and expression to keyframes (baking) to be able to export them.
+Convert an expression to keyframes (baking) to be able to export them.
 
 * An expression is applied to a property if the color of the values are red.
 * Hold down the `Alt` key while left/right clicking on a Stopwatch icon to enable expressions on a property:
