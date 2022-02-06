@@ -59,11 +59,8 @@ This is only used when running the "Render and import" task, located in the Home
 ***
 
 ### Todo List
-* Improve separated Text and parented layers export speed and performance by applying expressions on properties > convert them to keyframes
 * Convert .ai svg shapes to AE shapes
 * Loop helper, to apply loop info on layers so layer will be converted to a LoopGroup when exported
-* Make scale and rotation work on parented layers
-* Independently keyframe the scale and opacity on Text letters on export (when Export text per letter is enabled)
 * Make a few effects compatible for export like; fill color, gradient, audio spectrum, drop shadow, image filters etc
 * Full Shape bezier paths functionality
 * Make 3D layers exportable
