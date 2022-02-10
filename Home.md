@@ -72,9 +72,7 @@ This is only used when running the "Render and import" task, located in the Home
 ![Status tab](https://i.imgur.com/kGn2JdI.png)
 
 # Todo List
-* Group functionality so you can group exported layers into one single layer in storybrew
 * Convert .ai svg shapes to AE shapes
-* Loop helper, to apply loop info on layers so layer will be converted to a LoopGroup when exported
 * Make a few effects compatible for export like; fill color, gradient, audio spectrum, drop shadow, image filters etc
 * Full Shape bezier paths functionality
 * Make 3D layers exportable
