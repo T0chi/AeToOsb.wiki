@@ -25,8 +25,8 @@ The Home tab is for when you are ready to export a composition, or something lik
 
 ## Utilities tab
 ### General tab
-https://i.imgur.com/Zx1kmx5.png
-![Layer Group Helper](https://i.imgur.com/VFH6YiT.png)
+![General tab](https://i.imgur.com/Zx1kmx5.png)
+
 > **Layer Group Helper:** Type in a group name and click "Apply" to group selected layers into one layer in storybrew. Click "Apply" again to delete existing group markers.
 
 ![Layer Group Helper](https://i.imgur.com/VFH6YiT.png)
