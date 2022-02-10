@@ -25,11 +25,11 @@ The Home tab is for when you are ready to export a composition, or something lik
 
 ## Utilities tab
 ### General tab
-> **Layer Group Helper:** Type in a group name and click "Apply" to group selected layers into one layer in storybrew. Click "Apply" while the input field is empty to delete existing group markers.
+> **Layer Group Helper:** Type in a group name and click "Apply" to group selected layers into one layer in storybrew. Click "Apply" again to delete existing group markers.
 
 ![Layer Group Helper](https://i.imgur.com/VFH6YiT.png)
 
-> **Origin Helper:** Click on any origins to assign origin info onto selected layers. Click on any origins again, to delete existing origin markers.
+> **Origin Helper:** Click on any origins to assign origin info onto selected layers. Click on any origins again to delete existing origin markers.
 
 ![Origin Helper](https://i.imgur.com/xVlxtIh.png)
 
