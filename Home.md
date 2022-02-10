@@ -9,15 +9,13 @@ It may only work from one of these versions:
 * After Effects 2022 (October 2021, version 22.0)
 
 # Previews
-### AeToOsb Launcher
+## AeToOsb Launcher
 
 This is the first window which you will see. It's basically a launcher, and it's for when you want to close the main window to save space on your screen.
 
 ![AeToOsb Launcher](https://i.imgur.com/Dj05W5r.png)
 
-***
-
-### Home tab
+## Home tab
 
 The Home tab is for when you are ready to export a composition, or something like that :-). Use it for whatever you want!
 
@@ -25,21 +23,33 @@ The Home tab is for when you are ready to export a composition, or something lik
 
 ![Home tab](https://i.imgur.com/j57pRKD.png)
 
-***
+## Utilities tab
+### General tab
+> **Layer Group Helper:** Type in a group name and click "Apply" to group selected layers into one layer in storybrew. Click "Apply" while the input field is empty to delete existing group markers.
 
-### Utilities tab
+![Layer Group Helper](https://i.imgur.com/VFH6YiT.png)
 
-More utilities will probably be added in the future (if I'm not too lazy lol), but you can use these two for now.
+> **Origin Helper:** Click on any origins to assign origin info onto selected layers. Click on any origins again, to delete existing origin markers.
 
+![Origin Helper](https://i.imgur.com/xVlxtIh.png)
+
+> **Layering Helper:** Chose a layer type, and click on "Apply" to assign layering info onto selected layers. Click "Apply" again to delete existing layering markers.
+
+![Layering Helper](https://i.imgur.com/I9hssvR.png)
+
+### Text & Keyframe tab
 > **Text Helper:** is a utility which helps you split a Text layer into individual letters, words or lines. This is useful for when creating more advanced lyrics stuff.
 
 > **Keyframe Helper:** bakes a property and adds a keyframe every [custom interval] milliseconds. (a property is an object which affects a layer, like Scale, Position, Opacity etc). Baking basically means adding a keyframe every single frame, but in this case you can slightly reduce the amount of keyframes when the option "Optimize keyframes based on motion" is checked, in another case you can use the built-in effect "Smoother" to remove unnecessary keyframes after baking. "Smoother" can be found in the After Effects application under `Window > Smoother`.
 
-![Utilities tab](https://i.imgur.com/oRX2Rvg.png)
+![Text & Keyframe tab](https://i.imgur.com/PaJvBWF.png)
 
-***
+### Loop tab
+> **Loop Helper:** Click on "Start" or "End" to fill in the current frame into the input fields, choose a loop type, and click "Apply" to assign loop info onto seleced layers. Click "Apply" again to delete existing loop markers.
 
-### Settings tab
+![Loop Helper](https://i.imgur.com/WttDpdQ.png)
+
+## Settings tab
 
 The settings tab is for tweaking a few stuff to your likings. Some of the settings is disabled because I haven't implemented the functionality yet.
 
@@ -49,9 +59,7 @@ The settings tab is for tweaking a few stuff to your likings. Some of the settin
 
 ![Settings tab](https://i.imgur.com/UMBwqVF.png)
 
-***
-
-### Status tab
+## Status tab
 
 This is only used when running the "Render and import" task, located in the Home tab.
 
