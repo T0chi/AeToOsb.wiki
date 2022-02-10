@@ -8,15 +8,14 @@ It may only work from one of these versions:
 * After Effects CC 2015.1 (version 13.6.0)
 * After Effects 2022 (October 2021, version 22.0)
 
-***
-
-### Previews
+# Previews
 **AeToOsb Launcher**
 
 This is the first window which you will see. It's basically a launcher, and it's for when you want to close the main window to save space on your screen.
 
 ![AeToOsb Launcher](https://i.imgur.com/Dj05W5r.png)
 
+***
 
 **Home tab**
 
@@ -26,6 +25,7 @@ The Home tab is for when you are ready to export a composition, or something lik
 
 ![Home tab](https://i.imgur.com/j57pRKD.png)
 
+***
 
 **Utilities tab**
 
@@ -37,6 +37,7 @@ More utilities will probably be added in the future (if I'm not too lazy lol), b
 
 ![Utilities tab](https://i.imgur.com/oRX2Rvg.png)
 
+***
 
 **Settings tab**
 
@@ -48,6 +49,7 @@ The settings tab is for tweaking a few stuff to your likings. Some of the settin
 
 ![Settings tab](https://i.imgur.com/UMBwqVF.png)
 
+***
 
 **Status tab**
 
@@ -55,10 +57,7 @@ This is only used when running the "Render and import" task, located in the Home
 
 ![Status tab](https://i.imgur.com/TOzQoqn.png)
 
-
-***
-
-### Todo List
+# Todo List
 * Group functionality so you can group exported layers into one single layer in storybrew
 * Convert .ai svg shapes to AE shapes
 * Loop helper, to apply loop info on layers so layer will be converted to a LoopGroup when exported
