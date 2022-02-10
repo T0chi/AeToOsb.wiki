@@ -21,7 +21,7 @@ The Home tab is for when you are ready to export a composition, or something lik
 
 > **Render and import:** use this to export any composition which has unsupported layers **(Disabled layers are ignored)**. They will be exported as .png GIF frames. You can also run this with currently selected compositions in the project panel.
 
-![Home tab](https://i.imgur.com/j57pRKD.png)
+![Home tab](https://i.imgur.com/1Z8da05.png)
 
 ## Utilities tab
 ### General tab
@@ -59,13 +59,13 @@ The settings tab is for tweaking a few stuff to your likings. Some of the settin
 
 > **Output path:** paste a path for the output of the exported composition data (.json file). Ideally the path should be in the same storybrew project folder.
 
-![Settings tab](https://i.imgur.com/UMBwqVF.png)
+![Settings tab](https://i.imgur.com/HbpAiWu.png)
 
 ## Status tab
 
 This is only used when running the "Render and import" task, located in the Home tab.
 
-![Status tab](https://i.imgur.com/TOzQoqn.png)
+![Status tab](https://i.imgur.com/kGn2JdI.png)
 
 # Todo List
 * Group functionality so you can group exported layers into one single layer in storybrew
