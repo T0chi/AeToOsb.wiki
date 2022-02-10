@@ -9,7 +9,7 @@ It may only work from one of these versions:
 * After Effects 2022 (October 2021, version 22.0)
 
 # Previews
-**AeToOsb Launcher**
+### AeToOsb Launcher
 
 This is the first window which you will see. It's basically a launcher, and it's for when you want to close the main window to save space on your screen.
 
@@ -17,7 +17,7 @@ This is the first window which you will see. It's basically a launcher, and it's
 
 ***
 
-**Home tab**
+### Home tab
 
 The Home tab is for when you are ready to export a composition, or something like that :-). Use it for whatever you want!
 
@@ -27,7 +27,7 @@ The Home tab is for when you are ready to export a composition, or something lik
 
 ***
 
-**Utilities tab**
+### Utilities tab
 
 More utilities will probably be added in the future (if I'm not too lazy lol), but you can use these two for now.
 
@@ -39,7 +39,7 @@ More utilities will probably be added in the future (if I'm not too lazy lol), b
 
 ***
 
-**Settings tab**
+### Settings tab
 
 The settings tab is for tweaking a few stuff to your likings. Some of the settings is disabled because I haven't implemented the functionality yet.
 
@@ -51,7 +51,7 @@ The settings tab is for tweaking a few stuff to your likings. Some of the settin
 
 ***
 
-**Status tab**
+### Status tab
 
 This is only used when running the "Render and import" task, located in the Home tab.
 
