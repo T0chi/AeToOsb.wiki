@@ -25,6 +25,8 @@ The Home tab is for when you are ready to export a composition, or something lik
 
 ## Utilities tab
 ### General tab
+https://i.imgur.com/Zx1kmx5.png
+![Layer Group Helper](https://i.imgur.com/VFH6YiT.png)
 > **Layer Group Helper:** Type in a group name and click "Apply" to group selected layers into one layer in storybrew. Click "Apply" again to delete existing group markers.
 
 ![Layer Group Helper](https://i.imgur.com/VFH6YiT.png)
@@ -42,7 +44,7 @@ The Home tab is for when you are ready to export a composition, or something lik
 
 > **Keyframe Helper:** bakes a property and adds a keyframe every [custom interval] milliseconds. (a property is an object which affects a layer, like Scale, Position, Opacity etc). Baking basically means adding a keyframe every single frame, but in this case you can slightly reduce the amount of keyframes when the option "Optimize keyframes based on motion" is checked, in another case you can use the built-in effect "Smoother" to remove unnecessary keyframes after baking. "Smoother" can be found in the After Effects application under `Window > Smoother`.
 
-![Text & Keyframe tab](https://i.imgur.com/PaJvBWF.png)
+![Text & Keyframe tab](https://i.imgur.com/pSVjZtR.png)
 
 ### Loop tab
 > **Loop Helper:** Click on "Start" or "End" to fill in the current frame into the input fields, choose a loop type, and click "Apply" to assign loop info onto seleced layers. Click "Apply" again to delete existing loop markers.
