@@ -49,7 +49,7 @@ The Home tab is for when you are ready to export a composition, or something lik
 ### Loop tab
 > **Loop Helper:** Click on "Start" or "End" to fill in the current frame into the input fields, choose a loop type, and click "Apply" to assign loop info onto seleced layers. Click "Apply" again to delete existing loop markers.
 
-> You can type in the frames manually if you want to, find the current frame just look right below the Timecode/Frames units inside your composition (to the far left).
+> You can type in the frames manually if you want to, find the current frame right below the Timecode/Frames units inside your composition (to the far left).
 
 > **IMPORTANT:** (Optional) If your layer is a manually imported sequence, then remember to also add a loop marker onto it (start and end frame will be ignored).
 
