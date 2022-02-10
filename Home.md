@@ -13,7 +13,7 @@ It may only work from one of these versions:
 
 This is the first window which you will see. It's basically a launcher, and it's for when you want to close the main window to save space on your screen.
 
-![AeToOsb Launcher](https://i.imgur.com/Dj05W5r.png)
+![AeToOsb Launcher](https://i.imgur.com/OqdVHsV.png)
 
 ## Home tab
 
