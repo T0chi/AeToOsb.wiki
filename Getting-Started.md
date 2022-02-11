@@ -14,7 +14,7 @@ https://www.youtube.com/watch?v=hb2bbfiNBXA
 3. Open After Effects and make sure _Allow Scripts to Write Files and Access Network_ is enabled in After Effects preferences. To enable this setting, you should go to:
 * `Edit > Preferences > Scripting & Preferences > Allow Scripts to Write Files and Access Network`.
 
-4. Now to run the plugin, you should go to `File > Scripts` and select _AeToOsbLauncher.jsx_.
+4. Now to run the plugin, you should go to `File > Scripts` and select _AeToOsbLauncher.jsx_. If it cannot be found, then restart After Effects to refresh the listing.
 
 ## Composition setup
 Composition size should be exactly `1922` x `1080`. If you have already created one and need to resize it, then use 'Scale Composition.jsx' script located in `File > Scripts > Scale Composition.jsx` to resize it's content as well, and make sure to double check the composition settings `(Ctrl + K)` or `Composition > Composition Settings...`.
