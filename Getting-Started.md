@@ -26,7 +26,7 @@ Composition size should be exactly `1922` x `1080`. If you have already created 
 You need to put [markers](https://www.youtube.com/watch?v=elSOljmO87I) on some of the layers, so in both storybrew and .osb it will recognize which origin and layer each of the composition layer has.
 
 I made it easy for you to put markers on layers with some utilities;
-* In AeToOsb go to the utilities tab to find the helpers, documentation can be found [here](https://github.com/T0chi/AeToOsb/wiki#utilities-tab).
+* in AeToOsb go to the utilities tab to find the helpers, documentation can be found [here](https://github.com/T0chi/AeToOsb/wiki#utilities-tab).
 
 ### **You only need to put certain markers on these layers:**
 Text layers, Image layers, Sequences and Shape layers.
