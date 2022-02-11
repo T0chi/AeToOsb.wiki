@@ -39,7 +39,7 @@ Text layers, Image layers, Sequences and Shape layers.
 > * **Abbr.:** BG, F, P, FG, O, S.
 > * If no layering markers are found, value will always be Background.
 
-> **LoopTypes (sequences only):** LoopOnce, LoopForever.
+> **LoopTypes (always on sequences):** LoopOnce, LoopForever.
 > * **Abbr.:** LO, LF, 1, 0 (1 is equal to LoopOnce, 0 is equal to LoopForever).
 > * If no loop type markers are found, value will always be LoopOnce.
 
