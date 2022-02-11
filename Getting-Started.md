@@ -40,7 +40,7 @@ Text layers, Image layers, Sequences and Shape layers.
 > * **Abbr.:** LO, LF, 1, 0 (1 is equal to LoopOnce, 0 is equal to LoopForever).
 > * If no loop type markers are found, value will always be LoopOnce.
 
-Marker Helper utilities were added in [v1.0.6](https://github.com/T0chi/AeToOsb/releases/tag/v1.0.6).
+Marker utilities were added in [v1.0.6](https://github.com/T0chi/AeToOsb/releases/tag/v1.0.6).
 
 Marker abbreviations were added in [v0.8.3-beta](https://github.com/T0chi/AeToOsb/releases/tag/v0.8.3-beta).
 
