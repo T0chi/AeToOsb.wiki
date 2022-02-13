@@ -72,6 +72,7 @@ This is only used when running the "Render and import" task, located in the Home
 ![Status tab](https://i.imgur.com/kGn2JdI.png)
 
 # Todo List
+* Read .osb or .osu data (eg. for converting bookmarks to composition markers)
 * Convert .ai svg shapes to AE shapes
 * Make a few effects compatible for export like; fill color, gradient, audio spectrum, drop shadow, image filters etc
 * Full Shape bezier paths functionality
