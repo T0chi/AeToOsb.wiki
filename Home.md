@@ -5,7 +5,7 @@ Most of the general functionality should be working now.
 
 ### Disclaimer
 It may only work from one of these versions:
-* After Effects CC 2015.1 (version 13.6.0)
+* After Effects CC 2017 (November 2016, version 14.0)
 * After Effects 2022 (October 2021, version 22.0)
 
 # Previews
