@@ -8,7 +8,7 @@ It may only work from one of these versions.
 
 ### After Effects CC 2015.1 (13.6.0)
 > **Scripting methods added**
-> * Added: _Layer.id_ **<--------------- this one **was** being used in earlier versions of this plugin (beta)**
+> * Added: _Layer.id_ **<--- this one **was** being used in earlier versions of this plugin (beta)**
 
 ### After Effects CC 2017.1 (April 2017, version 14.2)
 _.osu bookmark import functionality will not work before this version._
