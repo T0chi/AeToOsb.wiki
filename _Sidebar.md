@@ -1,5 +1,6 @@
 # Home
   * **[[Home]]**
+  * [Features](https://github.com/T0chi/AeToOsb#features)
   * [Compatibilty](https://github.com/T0chi/AeToOsb/wiki#compatibility)
   * [Interface](https://github.com/T0chi/AeToOsb/wiki#interface)
     * [AeToOsb Launcher](https://github.com/T0chi/AeToOsb/wiki#aetoosb-launcher)
