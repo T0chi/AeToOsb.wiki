@@ -2,6 +2,8 @@
 
 Most of the general functionality should be working now.
 
+List of features can be found [here](https://github.com/T0chi/AeToOsb#features).
+
 # Compatibility
 It may only work from one of these versions.
 
