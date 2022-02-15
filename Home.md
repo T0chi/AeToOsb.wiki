@@ -1,4 +1,3 @@
-# AeToOsb
 **Abbreviations:** ATO or AEOSB, whichever is easiest to write.
 
 Most of the general functionality should be working now.
