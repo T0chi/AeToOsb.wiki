@@ -49,9 +49,12 @@ Marker abbreviations were added in [v0.8.3-beta](https://github.com/T0chi/AeToOs
 
 ## Import osu! bookmarks
 Added in AeToOsb v1.0.7.
+
 ![Import bookmarks](https://i.imgur.com/BFesIj1.png)
+
 ![Import bookmarks](https://i.imgur.com/KvFXsjg.gif)
-* Click on the 'Import bookmarks' button once again to delete added bookmarks.
+
+* Click on the 'Import bookmarks' button again to delete added bookmarks.
 
 ## Blending Mode
 Select any blending mode on a layer to apply Additive.
