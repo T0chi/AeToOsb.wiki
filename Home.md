@@ -8,7 +8,7 @@ It may only work from one of these versions:
 * After Effects CC 2015.1 (13.6.0)
 * After Effects CC 2017.1 (April 2017, version 14.2):
 > **Scripting Access to Composition Markers**
-> * – Added: _CompItem.markerProperty_
+> * Added: _CompItem.markerProperty_
 
 > .osu bookmark import functionality will not work before this version.
 * After Effects 2022 (October 2021, version 22.0)
