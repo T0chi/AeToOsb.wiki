@@ -1,21 +1,21 @@
-### AeToOsb
+# AeToOsb
 **Abbreviations:** ATO or AEOSB, whichever is easiest to write.
 
 Most of the general functionality should be working now.
 
-### Compatibility
+# Compatibility
 It may only work from one of these versions.
 
-**After Effects CC 2015.1 (13.6.0):**
+### After Effects CC 2015.1 (13.6.0)
 > **Scripting methods added**
 > * Added: _Layer.id_ **<--------------- this one **was** being used in earlier versions of this plugin (beta)**
 
-**After Effects CC 2017.1 (April 2017, version 14.2):**
-
+### After Effects CC 2017.1 (April 2017, version 14.2)
 _.osu bookmark import functionality will not work before this version._
 > **Scripting Access to Composition Markers**
 > * Added: _CompItem.markerProperty_
-* **After Effects 2022 (October 2021, version 22.0)**
+
+### After Effects 2022 (October 2021, version 22.0)
 
 # Previews
 ## AeToOsb Launcher
