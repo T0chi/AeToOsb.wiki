@@ -17,7 +17,7 @@ _.osu bookmark import functionality will not work before this version._
 
 ### After Effects 2022 (October 2021, version 22.0)
 
-# Previews
+# Interface
 ## AeToOsb Launcher
 
 This is the first window which you will see. It's basically a launcher, and it's for when you want to close the main window to save space on your screen.
