@@ -12,7 +12,7 @@ It may only work from one of these versions.
 > * Added: _Layer.id_ **<--- this one **was** being used in earlier versions of this plugin (beta)**
 
 ### After Effects CC 2017.1 (April 2017, version 14.2)
-_.osu bookmark import functionality will not work before this version._
+_.osu bookmark import functionality will not work before this version. Added in [v1.0.7](https://github.com/T0chi/AeToOsb/releases/tag/v1.0.7)._
 > **Scripting Access to Composition Markers**
 > * Added: _CompItem.markerProperty_
 
