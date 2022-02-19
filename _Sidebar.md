@@ -18,6 +18,7 @@
   * [Installing](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#install)
   * [Composition Setup](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#composition-setup)
   * [Layers & Markers](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#layers--markers)
+  * [Keyframes](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#keyframes)
   * [Import osu! bookmarks](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#import-osu-bookmarks)
   * [Blending Mode](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#blending-mode)
   * [Expressions](https://github.com/T0chi/AeToOsb/wiki/Getting-Started#expressions)
