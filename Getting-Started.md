@@ -48,7 +48,9 @@ Marker utilities were added in [v1.0.6](https://github.com/T0chi/AeToOsb/release
 Marker abbreviations were added in [v0.8.3-beta](https://github.com/T0chi/AeToOsb/releases/tag/v0.8.3-beta).
 
 ## Keyframes
-Hold keyframes cannot be detected on position if the dimensions are not separated.
+Hold keyframes cannot be detected on:
+* Position if the dimensions are not separated.
+* Other properties with spatial values.
 
 ## Import osu! bookmarks
 Added in [v1.0.7](https://github.com/T0chi/AeToOsb/releases/tag/v1.0.7).
