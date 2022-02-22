@@ -36,5 +36,5 @@
 
 # Contribute
   * **[[Contribute]]**
-  * [First Steps](https://github.com/T0chi/AeToOsb/wiki/Contribute#first-steps)
+  * [Good To Know](https://github.com/T0chi/AeToOsb/wiki/Contribute#good-to-know)
   * [Updates](https://github.com/T0chi/AeToOsb/wiki/Contribute#updates)
