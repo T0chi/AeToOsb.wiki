@@ -17,6 +17,7 @@ _.osu bookmark import functionality will not work before this version. Added in 
 > * Added: _CompItem.markerProperty_
 
 ### After Effects 2022 (October 2021, version 22.0)
+* AeToOsb has only been tested in this version.
 
 # Interface
 ## AeToOsb Launcher
