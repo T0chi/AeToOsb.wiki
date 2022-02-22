@@ -33,3 +33,8 @@
   * [Parented Layers](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#parented-layers)
   * [Compositions](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#composition)
   * [Storybrew](https://github.com/T0chi/AeToOsb/wiki/Troubleshoot#storybrew)
+
+# Contribute
+  * **[[Contribute]]**
+  * [First Steps](https://github.com/T0chi/AeToOsb/wiki/Contribute#first-steps)
+  * [Updates](https://github.com/T0chi/AeToOsb/wiki/Contribute#updates)
