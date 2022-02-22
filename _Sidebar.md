@@ -38,3 +38,4 @@
   * **[[Contribute]]**
   * [Good To Know](https://github.com/T0chi/AeToOsb/wiki/Contribute#good-to-know)
   * [Updates](https://github.com/T0chi/AeToOsb/wiki/Contribute#updates)
+  * [Resources](https://github.com/T0chi/AeToOsb/wiki/Contribute#resources)
