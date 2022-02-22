@@ -3,7 +3,7 @@ I could use some more help improving the user experience, so if you are interest
 
 # Good To Know
 * After Effects scripts only supports .JSX or .JSXBIN. (JSXBIN is binary of JSX).
-* After Effects as of currently (feb 2022) uses the painfully old JavaScript engine ES3 which goes back to the 90s.
+* After Effects as of currently (Feb 2022) uses the painfully old JavaScript engine ES3 which goes back to the 90s.
 * You may need polyfills or external libs to make certain methods, functions or syntaxes work.
 * This script does NOT work through the ExtendScript Toolkit (ESTK) or when it's inside the ScriptUI folder.
 
