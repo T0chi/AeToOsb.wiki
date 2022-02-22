@@ -26,6 +26,7 @@ Check the [Todo list](https://github.com/T0chi/AeToOsb/wiki#todo-list) to see wh
 # Resources
 These are resources specifically for scripting in After Effects.
 * API: [AE Scripting Guide](https://ae-scripting.docsforadobe.dev).
+* Scripting Tutorials: [AE Scripting Tutorials](https://www.youtube.com/c/NTProductions/videos).
 * Attribute Values: [AE Attribute Values](https://github.com/aenhancers/Types-for-Adobe/blob/master/AfterEffects/18.0/index.d.ts).
 * ExtendScript Tools Guide: [AE Javascript Tools Guide](https://extendscript.docsforadobe.dev/index.html).
 * Expression Reference: [AE Expression Reference](https://ae-expressions.docsforadobe.dev/index.html).
