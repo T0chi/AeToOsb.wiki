@@ -1,4 +1,4 @@
-I could use some more help making the user experience much better, so if you are a somewhat experienced programmer and you are interested in this project, then here's a few things that could help you get started.
+I could use some more help improving the user experience, so if you are a somewhat experienced programmer and you are interested in this project, then here's a few things that could help you get started.
 
 # Good To Know
 * After Effects as of currently (feb 2022) uses the painfully old JavaScript engine ES3 which goes back to the 90s.
