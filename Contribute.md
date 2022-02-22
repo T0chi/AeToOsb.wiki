@@ -10,7 +10,7 @@ I could use some more help improving the user experience, so if you are interest
 ### Important
 * Make sure the documents path inside AeToOsbLauncher.jsx, AeToOsb.jsx, easings.jsx and AeToOsb.cs are exactly: `~/Documents/AeToOsb/<file-name-&-extension>`. It will be renamed to a custom path through the installer.
 
-### Files
+### Main Files
 * AeToOsb Launcher: [AeToOsbLauncher.jsx](https://github.com/T0chi/AeToOsb/blob/main/AeToOsbLauncher.jsx).
 * Main AE script: [AeToOsb.jsx](https://github.com/T0chi/AeToOsb/blob/main/AeToOsb/AeToOsb.jsx).
 * Effect used in storybrew: [AeToOsb.cs](https://github.com/T0chi/AeToOsb/blob/main/AeToOsb/AeToOsb.cs).
