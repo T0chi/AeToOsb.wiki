@@ -24,5 +24,11 @@ Check the [Todo list](https://github.com/T0chi/AeToOsb/wiki#todo-list) to see wh
 * I will apply your changes for the next update if they have been approved.
 
 # Resources
+* AE Scripting Guide: [After Effects Scripting Guide](https://ae-scripting.docsforadobe.dev).
+* AE Attribute Values: [https://github.com/aenhancers/Types-for-Adobe/blob/master/AfterEffects/18.0/index.d.ts).
+* AE Javascript Tools Guide CC: [After Effects Scripting Guide](https://extendscript.docsforadobe.dev/index.html).
+* AE Expression Reference: [After Effects Scripting Guide](https://ae-expressions.docsforadobe.dev/index.html).
+* Adobe Development Utils for VS Code: [https://marketplace.visualstudio.com/items?itemName=AlexMunteanu.adobe-dev-utils).
+
 ### Debugging
 * You can use the [ExtendScript Debugger](https://marketplace.visualstudio.com/items?itemName=Adobe.extendscript-debug) VS Code extension to debug the script, although it only works on older versions of After Effects and may be buggy.
