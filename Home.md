@@ -90,5 +90,5 @@ This is only used when running the "Render and import" task, located in the Home
 * Marker that flags a layer/composition as (hitobject-overlay-effect)
 * Possibly support masking, [gaussian blur, drop shadow & outer glow](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.drawinggroup.bitmapeffect?view=windowsdesktop-6.0) effects using [PresentationCore.dll](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.effects?view=windowsdesktop-6.0)
 
-If you want to help and contribute to this project, then go to [Contribute]() to see what you need to know before starting.
+If you want to help and contribute to this project, then go to [Contribute](https://github.com/T0chi/AeToOsb/wiki/Contribute) to see what you need to know before starting.
 * You may need to know a bit about how After Effects works, before diving into this.
