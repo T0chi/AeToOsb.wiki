@@ -5,7 +5,7 @@ I could use some more help improving the user experience, so if you are interest
 * After Effects scripts only supports .JSX or .JSXBIN. (JSXBIN is binary of JSX).
 * After Effects as of currently (Feb 2022) uses the painfully old JavaScript engine ES3 which goes back to the 90s.
 * You may need polyfills or external libs to make certain methods, functions or syntaxes work.
-* This script does NOT work through the ExtendScript Toolkit (ESTK) or when it's inside the ScriptUI folder.
+* This script does NOT work through the ExtendScript Toolkit (ESTK) or when it's inside the ScriptUI Panels folder.
 
 ### Important
 * Make sure all the documents paths inside of AeToOsbLauncher.jsx, AeToOsb.jsx, easings.jsx and AeToOsb.cs are exactly: `~/Documents/AeToOsb/<file-name-&-extension>`. It will be renamed to a custom path through the installer.
