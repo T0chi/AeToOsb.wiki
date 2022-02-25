@@ -8,7 +8,7 @@ I could use some more help improving the user experience, so if you are interest
 * This script does NOT work through the ExtendScript Toolkit (ESTK) or when it's inside the ScriptUI Panels folder.
 
 ### Important
-* Make sure all the documents paths inside of AeToOsbLauncher.jsx, AeToOsb.jsx, easings.jsx and AeToOsb.cs are exactly: `~/Documents/AeToOsb/<file-name-&-extension>`. It will be renamed to a custom path through the installer.
+* Make sure all the documents paths inside of AeToOsbLauncher.jsx, AeToOsb.jsx, easings.jsx and AeToOsb.cs are exactly: `~/Documents/AeToOsb/<file-name-&-extension>` (keep file names & ext. as is, so don't change them to '<file-name-&-extension>'). It will be renamed to a custom path through the installer.
 
 ### Main Files
 * AeToOsb Launcher: [AeToOsbLauncher.jsx](https://github.com/T0chi/AeToOsb/blob/main/AeToOsbLauncher.jsx).
