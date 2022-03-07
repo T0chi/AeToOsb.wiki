@@ -49,7 +49,7 @@ Marker abbreviations were added in [v0.8.3-beta](https://github.com/T0chi/AeToOs
 
 ## Application Path
 In some cases AeToOsb may need the location for the After Effects program (when exporting big projects).
-* Find `afterEffectApplicationPath` inside the `settings.json` located in your Documents folder
+* Find `afterEffectApplicationPath` inside the `settings.json` located in your Documents folder.
 * Add the application path like `"C:\\Program Files\\Adobe\\Adobe After Effects <ae-version>\\Support Files\\AfterFX.exe"`
 * Make sure the slashes are exactly like `\\`.
 
