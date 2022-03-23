@@ -96,7 +96,7 @@ Not supported yet.
 ## Exporting
 1. Open storybrew and create a new project.
 
-2. Now, go to After Effects and open the plugin. Since this might be your first time using it, I advise you to go through all the settings and teak them to your likings. Remember to fill in the scriptslibrary folder and output paths. The scriptslibrary folder can be found in your storybrew project folder.
+2. Now, go to After Effects and open the plugin. Since this might be your first time using it, I advise you to go through all the settings and tweak them to your likings. Remember to fill in the scriptslibrary folder and output paths. The scriptslibrary folder can be found in your storybrew project folder.
 
 3. Click on _Export compositions_, wait till it's finished and then open storybrew.
 
