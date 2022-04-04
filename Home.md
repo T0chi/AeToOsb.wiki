@@ -83,7 +83,7 @@ This is only used when running the "Render and import" task, located in the Home
 ![Status tab](https://i.imgur.com/kGn2JdI.png)
 
 # Todo List
-* Convert .ai svg shapes to AE shapes
+* Sync certain changes from AeToOsb.cs to AE exported comps & layers.
 * Make a few effects compatible for export like; gradient, audio spectrum, drop shadow, image filters etc
 * Full Shape bezier paths functionality
 * Make 3D layers exportable
